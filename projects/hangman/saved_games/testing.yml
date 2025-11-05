@@ -1,0 +1,17 @@
+---
+:word: !ruby/object:SecretWord
+  choice: litigation
+:display:
+- _
+- _
+- _
+- _
+- _
+- _
+- _
+- _
+- _
+- _
+:life: 8
+:player_misses: []
+:player_guess_history: []

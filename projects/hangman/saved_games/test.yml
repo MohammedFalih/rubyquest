@@ -1,0 +1,26 @@
+---
+:word: !ruby/object:SecretWord
+  choice: arrival
+:display:
+- a
+- r
+- r
+- i
+- v
+- a
+- _
+:life: 4
+:player_misses:
+- b
+- s
+- e
+- h
+:player_guess_history:
+- a
+- b
+- s
+- e
+- h
+- r
+- i
+- v
